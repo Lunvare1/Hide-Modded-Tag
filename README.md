@@ -3,4 +3,4 @@ Lethal Company Mod that hides the modded tag when you host a public lobby with m
 
 Meant to only be used with client sided QOL mods, otherwise you should inform your teammates what they should expect in the game.
 
-To use, you need BepInEx and put the dll file into BepInEx > Plugins folder.
+To use, you need BepInEx and put HideModdedTag.dll file into BepInEx > Plugins folder.
